@@ -1,0 +1,15 @@
+module ShiftCare
+  class Client
+    attr_reader :id, :full_name, :email
+
+    def initialize(attrs)
+      @id = attrs[:id]
+      @full_name = attrs[:full_name]
+      @email = attrs[:email]
+    end
+
+    def to_s
+      "#{full_name} (ID: #{id}, Email: #{email})"
+    end
+  end
+end
